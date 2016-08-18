@@ -1,6 +1,6 @@
 # 1. 简介
 
-koa-lana是基于koa 2.x的新一代Nodejs轻量级web框架。
+koa-lana是基于koa 2.x的新一代Nodejs轻量级web框架,实现微信第三方开发平台。
 
 ## 1.1 特征
 
@@ -8,6 +8,7 @@ koa-lana是基于koa 2.x的新一代Nodejs轻量级web框架。
 * await异步语法支持，支持代码并行运行；
 * 继承koa2，generator,使用koa-compose压栈进入队列，返回promise
 * 支持使用express方式写路由
+* 实现微信第三方公众平台对接，微信公众号代运营
 
 ## 1.2 目录结构
 
